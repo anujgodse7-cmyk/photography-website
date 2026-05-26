@@ -1,0 +1,6 @@
+.portfolio-img {
+    width: 100%;
+    height: 250px; /* yaha apki pasand ki fixed height set karo */
+    object-fit: cover; /* image ko crop karke box fill karega */
+    border-radius: 10px; /* thoda rounded corner optional */
+}
